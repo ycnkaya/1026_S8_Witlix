@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Blacklist",
+    "img": "10.jpg",
+    "type": 0,
+    "cat": "popular",
+    "duration": "16 + 2h 21min",
+    "derscription": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate."
+  },
+  {
+    "id": 2,
+    "name": "El Chapo",
+    "img": "5.jpg",
+    "type": 0,
+    "cat": "popular",
+    "duration": "16 + 2h 21min",
+    "derscription": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate."
+  },
+  {
+    "id": 3,
+    "name": "Berlin",
+    "img": "6.jpg",
+    "type": 0,
+    "cat": "dizi",
+    "duration": "16 + 2h 21min",
+    "derscription": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate."
+  },
+  {
+    "id": 4,
+    "name": "Prison Break",
+    "img": "7.jpg",
+    "type": 1,
+    "cat": "film",
+    "duration": "16 + 2h 21min",
+    "derscription": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate."
+  },
+  {
+    "id": 5,
+    "name": "The Madnes",
+    "img": "8.jpg",
+    "type": 1,
+    "cat": "belgesel",
+    "duration": "16 + 2h 21min",
+    "derscription": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate."
+  },
+  {
+    "id": 6,
+    "name": "Lost",
+    "img": "9.jpg",
+    "type": 1,
+    "cat": "dizi",
+    "duration": "16 + 2h 21min",
+    "derscription": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate."
+  }
+]

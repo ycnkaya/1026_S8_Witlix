@@ -1,0 +1,49 @@
+section {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+
+.section-header a {
+  font-size: 0.8rem;
+  color: rgb(148, 146, 146);
+  transition: 0.3s;
+}
+
+.section-header a:hover {
+  color: red;
+}
+
+.section-items {
+  gap: 1rem;
+}
+
+.section-items .item {
+  position: relative;
+}
+
+.section-items .item a {
+  background-color: #000;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.3rem;
+  position: absolute;
+  right: 10px;
+  bottom: 15px;
+  font-size: 0.8rem;
+  transition: 0.3s;
+}
+
+.section-items .item a:hover {
+  background-color: red;
+}
+
+.section-items .item img {
+  width: 100%;
+  border-radius: 0.3rem;
+  transition: 0.3s;
+}
+
+.section-items .item img:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}

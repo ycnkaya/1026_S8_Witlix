@@ -1,0 +1,11 @@
+header .user-control-panel {
+  gap: 0.5rem;
+}
+
+.user-control-panel input {
+  background-color: #000;
+  border: 1px solid rgb(168, 168, 168);
+  padding: 0.3rem 0.6rem;
+  color: rgb(168, 168, 168);
+  border-radius: 0.3rem;
+}

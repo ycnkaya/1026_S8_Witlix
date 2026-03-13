@@ -1,0 +1,52 @@
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 1rem;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('./src/assets/bg.jpg') no-repeat, center/cover;
+  padding: 4rem 2rem;
+  aspect-ratio: 2/1;
+  border-radius: 0.3rem;
+}
+
+main .rating {
+  justify-content: flex-start;
+  gap: 1rem;
+}
+
+main .rating .stars {
+  color: goldenrod;
+}
+
+main .rating .age {
+  border: 1px solid red;
+  border-radius: 0.3rem;
+  padding: 0.1rem 0.3rem;
+}
+
+main p,
+main ul li {
+  line-height: 1.5;
+}
+
+main p {
+  width: 70%;
+  text-align: justify;
+}
+
+main ul li span {
+  color: red;
+  font-weight: bold;
+}
+
+main a {
+  background-color: red;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.3rem;
+  transition: 0.3s;
+}
+
+main a:hover {
+  background-color: black;
+}

@@ -1,0 +1,50 @@
+footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.terms {
+  width: 60%;
+  font-size: 0.8rem;
+  color: rgb(168, 168, 168);
+}
+
+.terms,
+.social,
+.apps {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+
+.social h4,
+.apps h4 {
+  font-size: 0.9rem;
+}
+
+.terms nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.terms p {
+  text-align: justify;
+}
+
+.social img,
+.apps img {
+  height: 30px;
+}
+
+@media (max-width: 810px) {
+  footer {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    row-gap: 2rem;
+    gap: 4rem;
+  }
+  .terms {
+    width: 100%;
+  }
+}
